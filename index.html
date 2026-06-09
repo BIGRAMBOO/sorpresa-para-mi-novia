@@ -3,32 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sorpresa ❤️</title>
+<title>Una sorpresa para ti ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="container">
-<h1>Una pequeña sorpresa para ti ❤️</h1>
-<p class="sub">Toca la galleta para descubrir tu regalo</p>
+    <div class="card-main">
+        <h1>Una pequeña sorpresa para ti ❤️</h1>
+        <p class="subtitle">Toca la galleta de la suerte para descubrir tu regalo</p>
 
-<div id="cookie" class="cookie">
-<div class="half left"></div>
-<div class="half right"></div>
-<div class="paper"></div>
-</div>
+        <div id="cookie" class="cookie">
+            <div class="cookie-full"></div>
+        </div>
 
-<div id="voucher" class="voucher hidden">
-<h2>🎁 VALE REGALO</h2>
-<p>Este vale puede canjearse por una experiencia especial en cualquier lugar de Madrid que tú elijas.</p>
-<p><strong>Validez:</strong> Cuando tú quieras ❤️</p>
-<p><strong>Firmado:</strong> Cristian</p>
-<button onclick="showFinal()">Elegir mi destino</button>
-</div>
+        <div id="voucher" class="voucher hidden">
+            <h2>🎁 VALE REGALO</h2>
+            <p>Este vale puede canjearse por una experiencia especial en cualquier lugar de Madrid que tú elijas.</p>
+            <div class="line"></div>
+            <p><strong>Validez:</strong> Cuando tú quieras</p>
+            <p><strong>Firmado:</strong> Cristian ❤️</p>
+            <button onclick="showFinal()">Elegir mi destino</button>
+        </div>
 
-<div id="final" class="final hidden">
-Ya estoy deseando vivirlo contigo ❤️
-</div>
+        <div id="final" class="final hidden">
+            Ya estoy deseando vivirlo contigo ❤️
+        </div>
+    </div>
 </div>
 <script src="script.js"></script>
 </body>

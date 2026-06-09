@@ -1,7 +1,9 @@
-
-document.getElementById('cookie').addEventListener('click',()=>{
- document.getElementById('cookie').classList.add('broken');
- setTimeout(()=>document.getElementById('voucher').classList.remove('hidden'),1200);
+const cookie=document.getElementById('cookie');
+cookie.addEventListener('click',()=>{
+ cookie.style.opacity='0';
+ setTimeout(()=>{
+   document.getElementById('voucher').classList.remove('hidden');
+ },400);
 },{once:true});
 
 function showFinal(){
