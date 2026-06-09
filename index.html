@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una sorpresa para ti ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles"></div>
+
+<div class="container">
+    <h1>Una pequeña sorpresa para ti ❤️</h1>
+    <p>Toca la galleta de la suerte para descubrir tu regalo</p>
+
+    <div id="cookie" class="cookie">
+        <div class="half left"></div>
+        <div class="half right"></div>
+        <div class="paper"></div>
+    </div>
+
+    <div id="card" class="card hidden">
+        <h2>🎁 VALE REGALO</h2>
+        <p>Este vale puede canjearse por una experiencia especial en cualquier lugar de Madrid que tú elijas.</p>
+        <div class="divider"></div>
+        <p><strong>Validez:</strong> Cuando tú quieras</p>
+        <p><strong>Firmado:</strong> Cristian ❤️</p>
+        <button onclick="showFinal()">Elegir mi destino</button>
+    </div>
+
+    <div id="final" class="final hidden">
+        Perfecto ❤️ Ya estoy deseando vivirlo contigo.
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
