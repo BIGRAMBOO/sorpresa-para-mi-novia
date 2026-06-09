@@ -1,10 +1,7 @@
 
-const cookie=document.getElementById('cookie');
-cookie.addEventListener('click',()=>{
- cookie.classList.add('broken');
- setTimeout(()=>{
-   document.getElementById('card').classList.remove('hidden');
- },1500);
+document.getElementById('cookie').addEventListener('click',()=>{
+ document.getElementById('cookie').classList.add('broken');
+ setTimeout(()=>document.getElementById('voucher').classList.remove('hidden'),1200);
 },{once:true});
 
 function showFinal(){
